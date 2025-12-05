@@ -1,0 +1,34 @@
+{
+  "name": "book-manager",
+  "version": "1.0.0",
+  "description": "A book management application",
+  "main": "src/server.ts",
+  "scripts": {
+    "start": "ts-node src/server.ts",
+    "build": "tsc",
+    "test": "jest",
+    "lint": "eslint ."
+  },
+  "dependencies": {
+    "express": "^4.17.1",
+    "pg": "^8.7.1",
+    "prisma": "^2.30.0",
+    "dotenv": "^10.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^4.4.4",
+    "ts-node": "^10.4.0",
+    "jest": "^27.0.6",
+    "ts-jest": "^27.0.6",
+    "eslint": "^7.32.0",
+    "@typescript-eslint/parser": "^4.32.0",
+    "@typescript-eslint/eslint-plugin": "^4.32.0"
+  },
+  "keywords": [
+    "book",
+    "management",
+    "application"
+  ],
+  "author": "Your Name",
+  "license": "MIT"
+}
